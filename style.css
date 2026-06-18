@@ -1,0 +1,373 @@
+body {
+    background-color: rgb(248, 245, 245);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width : 1370px;
+    margin: 30px auto;
+}
+
+.nav_icon {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    margin-left: 0px;
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+.nav_icon :hover {
+    color: #464646;
+}
+
+.nav_icon > svg {
+    width: 28px;
+    height: 28px;
+}
+
+.nav_icon > span {
+    font-size: 30px;
+    font-family:'Times New Roman', Times, serif
+}
+
+.nav_items {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-left: 500px;
+    cursor: pointer; 
+}
+
+.nav_items > span:hover {
+    color: #464646;
+}
+
+.nav_items > button {
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav_items > .button_1:hover {
+    background-color: #e1e1e1;
+}
+
+.button_1 {
+    background-color: white;
+    color: black;
+}
+
+.button_2 {
+    background-color: black;
+    color: white;
+}
+
+.button_2:hover {
+    background-color: #333333;
+}
+
+.Hero_section {
+    display: grid;
+    grid-template-columns:repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 150px;
+    height: fit-content;
+}
+
+.hero_button_box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 40px;
+    width: 400px;
+    height: 270px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    background-color:rgb(243, 241, 241);
+    
+}
+
+.hero_box_1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    width: 500px;
+    height: 550px;
+}
+
+.hero_text_1 {
+    width: 300px;
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.hero_text_2 {
+    font-size: 20px;
+}
+
+.hero_box_1_button_1 {
+    width: 70%;
+    height: 2.5pc;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hero_box_1_button_1:hover {
+    background-color: #bfbfbf ;
+}
+
+.hero_box_1_input {
+    width: 70%;
+    height: 2.5pc;
+    border-radius: 10px;
+    text-align: start;
+    padding-left: 10px;
+}
+
+.hero_box_1_button_2 {
+    width: 70%;
+    height: 2.5pc;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.hero_box_1_button_2:hover {
+    background-color: #bfbfbf ;
+}
+
+.hero_box_1_button_3 {
+    width: 50%;
+    height: 2.5pc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.hero_box_1_button_3:hover {
+    background-color: #bfbfbf;
+}
+
+.paragraf_2 {
+    font-size: 13px;
+}
+
+.paragraf_1 {
+    font-size: larger;
+}
+
+.paragraf_2 > span {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.paragraf_2 > span:hover {
+    color: #464646;
+}
+
+.video {
+    width: 600px;
+    height: 700px;
+    background-color: #e1e1e1;
+}
+
+.hero_box_2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    width: 601px;
+    height: 701px;   
+}
+
+.main_heading {
+    display: flex;
+    justify-content:center;
+    text-align: center;
+    font-size: 40px;
+    width: 230px;
+    margin-left: 42%;
+    margin-top: 230px;
+}
+
+.subscription {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 320px;
+    height: 48px;
+    margin-left:  38.7%;
+    border: 2px solid black;
+    border-radius: 30px;
+    background-color: #bfbfbf;
+}
+
+.sub_button_1 {
+    width: 40%;
+    height: 3pc;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.sub_button_1:hover {
+    background-color: #fffdfd;
+}
+
+.sub_button_2 {
+    width: 60%;
+    height: 3pc;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #bfbfbf;
+    border: none;
+}
+
+.sub_button_2:hover {
+    background-color: #bfbfbf;
+}
+
+.main-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.plan-toggle{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 4px;
+}
+
+.plan-toggle p{
+    margin: 0;
+    padding: 8px 20px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.plan-toggle p.active{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+.main-cards{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: space-around;
+    gap: 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.card-1{
+     border: 1px solid #ffffff;
+     border-radius: 15px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: flex-start;
+     gap: 20px;
+     background-color: #e1e1e1;
+}
+
+.card-2{
+     border: 1px solid #ffffff;
+     border-radius: 15px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: flex-start;
+     gap: 20px;
+     background-color: #e1e1e1;
+}
+
+.card-3{
+    border: 1px solid #ffffff;
+     border-radius: 15px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: flex-start;
+     gap: 20px;
+     background-color: #e1e1e1;
+}
+
+
+.card-1 button{
+    width: 250%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    border-color: #ffffff;
+    background-color: black;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+.card-2 button{
+    width: 170%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    border-color: #ffffff;
+    background-color: black;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+.card-3 button{
+    width: 170%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    border-color: #ffffff;
+    background-color: black;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.card-1 button:hover {
+    background-color: #bfbfbf;
+    border-color: #bfbfbf;
+    cursor: pointer;
+}
+
+.card-2 button:hover {
+    background-color: #bfbfbf;
+    border-color: #bfbfbf;
+    cursor: pointer;
+}
+
+.card-3 button:hover {
+    background-color: #bfbfbf;
+    border-color: #bfbfbf;
+    cursor: pointer;
+}
